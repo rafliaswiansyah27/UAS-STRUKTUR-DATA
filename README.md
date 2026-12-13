@@ -11,7 +11,7 @@ Table, kamus simpul pada Graph). Seluruh data yang dipakai adalah **data simulas
 |---|---|
 | Nomor kelompok | 7 |
 | Anggota | M Rafli Aswiansyah (12550111263), M. Raihan Gunawan (12550111507), NurFazrina (12550121131) |
-| Link GitHub | _(isi setelah di-push, lihat bagian "Panduan GitHub")_ |
+| Link GitHub | _(https://github.com/rafliaswiansyah27/UAS-STRUKTUR-DATA.git)_ |
 
 ## 1. Cara menjalankan
 
